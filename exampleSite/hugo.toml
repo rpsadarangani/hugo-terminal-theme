@@ -1,0 +1,36 @@
+baseURL = "https://example.com/"
+languageCode = "en-us"
+title = "jane doe"
+theme = "terminal"
+
+[params]
+  description = "software engineer — building things for the web"
+  author = "Jane Doe"
+  terminalPrompt = "~ jane_"       # shown in header with blinking cursor
+  twitter = "@janedoe"             # optional: twitter card meta tag
+  # cloudflareAnalytics = "your-token" # optional: cloudflare web analytics
+
+[menu]
+  [[menu.main]]
+    name = "/home"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "/blog"
+    url = "/blog/"
+    weight = 2
+  [[menu.main]]
+    name = "/setup"
+    url = "/setup/"
+    weight = 3
+  [[menu.main]]
+    name = "/contact"
+    url = "/contact/"
+    weight = 4
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false

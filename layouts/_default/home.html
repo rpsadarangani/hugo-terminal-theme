@@ -1,0 +1,52 @@
+{{ define "main" }}
+<section class="hero">
+  <h1>{{ .Title }}</h1>
+  <div class="prose">
+    {{ .Content }}
+  </div>
+</section>
+
+{{ with .Params.timeline }}
+<section>
+  <h2 class="section-heading">career</h2>
+  <ul class="timeline">
+    {{ range . }}
+    <li class="timeline-item{{ if .current }} current{{ end }}">
+      <div class="timeline-role">{{ .role }}</div>
+      <div class="timeline-company">{{ .company }}</div>
+      <div class="timeline-date">{{ .date }}</div>
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+
+{{ with .Params.education }}
+<section>
+  <h2 class="section-heading">education</h2>
+  <ul class="timeline">
+    {{ range . }}
+    <li class="timeline-item">
+      <div class="timeline-role">{{ .degree }}</div>
+      <div class="timeline-company">{{ .school }}</div>
+      <div class="timeline-date">{{ .date }}</div>
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+
+{{ with .Params.skills }}
+<section>
+  <h2 class="section-heading">skills</h2>
+  <div class="skills-grid">
+    {{ range $category, $items := . }}
+    <div class="skill-group">
+      <span class="skill-category">{{ $category }}</span>
+      <span class="skill-items">{{ delimit $items ", " }}</span>
+    </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+{{ end }}

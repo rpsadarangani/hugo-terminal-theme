@@ -1,0 +1,12 @@
+name = "terminal"
+license = "MIT"
+licenselink = "https://github.com/rpsadarangani/hugo-terminal-theme/blob/main/LICENSE"
+description = "A minimal, terminal-inspired Hugo theme with dark/light mode"
+homepage = "https://github.com/rpsadarangani/hugo-terminal-theme"
+demosite = "https://rahulsadarangani.com"
+tags = ["minimal", "terminal", "dark-mode", "light-mode", "blog", "portfolio", "responsive", "monospace"]
+min_version = "0.120.0"
+
+[author]
+  name = "Rahul Sadarangani"
+  homepage = "https://rahulsadarangani.com"

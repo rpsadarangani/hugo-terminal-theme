@@ -1,0 +1,199 @@
+/* Navigation */
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.site-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.site-title:hover {
+  color: var(--accent-hover);
+  text-decoration: none;
+}
+
+.cursor {
+  display: inline-block;
+  width: 8px;
+  height: 1.1em;
+  background: var(--accent);
+  margin-left: 2px;
+  vertical-align: text-bottom;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0;
+}
+
+.nav-links a {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Theme toggle */
+.theme-toggle {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 3px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.theme-toggle:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Career timeline */
+.timeline {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 1.5rem 1.5rem;
+  border-left: 1px solid var(--border);
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  top: 6px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.timeline-item.current::before {
+  box-shadow: 0 0 0 3px var(--selection-bg);
+}
+
+.timeline-role {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.timeline-company {
+  color: var(--accent);
+}
+
+.timeline-date {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* Hero section */
+.hero {
+  margin-bottom: 2.5rem;
+}
+
+.hero h1 {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.hero p {
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+/* Section heading */
+.section-heading {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  color: var(--text);
+}
+
+/* Skills grid */
+.skills-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.skill-group {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.skill-category {
+  color: var(--accent);
+  min-width: 120px;
+  flex-shrink: 0;
+}
+
+.skill-category::before {
+  content: "> ";
+  color: var(--text-secondary);
+}
+
+.skill-items {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 600px) {
+  .skill-group {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .skill-category {
+    min-width: unset;
+  }
+}
+
+/* Footer */
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    gap: 0.75rem;
+  }
+
+  .nav-links {
+    gap: 0.75rem;
+    width: 100%;
+  }
+}

@@ -1,0 +1,40 @@
+/* Setup page */
+.setup-content h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--accent);
+}
+
+.setup-content h2::before {
+  content: "# ";
+  color: var(--text-secondary);
+}
+
+.setup-content h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.setup-content ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.setup-content li {
+  padding: 0.35rem 0;
+  padding-left: 1.25rem;
+  position: relative;
+  color: var(--text-secondary);
+}
+
+.setup-content li::before {
+  content: ">";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+.setup-content li strong {
+  color: var(--text);
+}

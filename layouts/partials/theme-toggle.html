@@ -1,0 +1,19 @@
+<button class="theme-toggle" aria-label="Toggle theme">
+  <span class="theme-toggle-icon"></span>
+</button>
+<script>
+(function(){
+  var btn = document.querySelector('.theme-toggle');
+  function label(){
+    var t = document.documentElement.getAttribute('data-theme');
+    btn.textContent = t === 'dark' ? '[ light ]' : '[ dark ]';
+  }
+  label();
+  btn.addEventListener('click', function(){
+    var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+    label();
+  });
+})();
+</script>
