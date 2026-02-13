@@ -1,14 +1,27 @@
-baseURL = "https://example.com/"
+baseURL = "https://rpsadarangani.github.io/hugo-terminal-theme/"
 languageCode = "en-us"
 title = "jane doe"
 theme = "terminal"
+[pagination]
+  pagerSize = 7
 
 [params]
   description = "software engineer — building things for the web"
   author = "Jane Doe"
   terminalPrompt = "~ jane_"       # shown in header with blinking cursor
   twitter = "@janedoe"             # optional: twitter card meta tag
-  # cloudflareAnalytics = "your-token" # optional: cloudflare web analytics
+
+  # Optional: structured data for homepage
+  # jobTitle = "Senior Software Engineer"
+  # worksFor = "Acme Corp"
+  # sameAs = ["https://github.com/janedoe", "https://linkedin.com/in/janedoe"]
+
+  # Optional: giscus comments (https://giscus.app)
+  # [params.giscus]
+  #   repo = "your-username/your-repo"
+  #   repoId = "your-repo-id"
+  #   category = "Blog Comments"
+  #   categoryId = "your-category-id"
 
 [menu]
   [[menu.main]]

@@ -4,16 +4,15 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "{{ .Site.Params.author }}",
-  "url": "{{ .Site.BaseURL }}",
-  "jobTitle": "Staff Engineer — Infrastructure & Platform",
+  "url": "{{ .Site.BaseURL }}"{{ with .Site.Params.jobTitle }},
+  "jobTitle": "{{ . }}"{{ end }}{{ with .Site.Params.worksFor }},
   "worksFor": {
     "@type": "Organization",
-    "name": "Slice Small Finance Bank"
-  },
-  "sameAs": [
-    "https://github.com/rpsadarangani",
-    "https://linkedin.com/in/rpsadarangani"
-  ]
+    "name": "{{ . }}"
+  }{{ end }}{{ with .Site.Params.sameAs }},
+  "sameAs": [{{ range $i, $url := . }}{{ if $i }},{{ end }}
+    "{{ $url }}"{{ end }}
+  ]{{ end }}
 }
 </script>
 {{ end }}

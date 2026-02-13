@@ -1,6 +1,7 @@
 ---
 title: "getting started with hugo terminal theme"
 date: 2026-01-01
+lastmod: 2026-01-01
 description: "a quick guide to setting up this theme for your personal site."
 tags: ["hugo", "tutorial"]
 ---
