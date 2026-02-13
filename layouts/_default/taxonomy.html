@@ -1,0 +1,12 @@
+{{ define "main" }}
+<h1 class="section-heading">tags</h1>
+
+<div class="tag-index">
+  {{ range .Pages }}
+  <a href="{{ .RelPermalink }}" class="tag-index-item">
+    <span class="tag-index-name">{{ .Title }}</span>
+    <span class="tag-index-count">{{ len .Pages }}</span>
+  </a>
+  {{ end }}
+</div>
+{{ end }}

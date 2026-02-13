@@ -1,5 +1,5 @@
 body {
-  font-family: "SF Mono", "Cascadia Code", "Fira Code", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  font-family: var(--font-mono);
   font-size: 15px;
   line-height: 1.7;
   color: var(--text);

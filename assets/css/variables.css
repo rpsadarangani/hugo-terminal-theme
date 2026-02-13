@@ -1,24 +1,49 @@
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root,
 [data-theme="dark"] {
   --bg: #0a0a0a;
   --bg-secondary: #111111;
   --text: #e0e0e0;
   --text-secondary: #888888;
-  --accent: #00ff88;
-  --accent-hover: #00cc6a;
+  --accent: #00d4ff;
+  --accent-hover: #00a8cc;
   --border: #222222;
   --code-bg: #161616;
-  --selection-bg: #00ff8833;
+  --selection-bg: #00d4ff33;
+  --font-mono: "JetBrains Mono", "SF Mono", "Cascadia Code", monospace;
 }
 
 [data-theme="light"] {
-  --bg: #fafafa;
-  --bg-secondary: #f0f0f0;
-  --text: #1a1a1a;
-  --text-secondary: #666666;
-  --accent: #007744;
-  --accent-hover: #005533;
-  --border: #dddddd;
-  --code-bg: #f0f0f0;
-  --selection-bg: #00774433;
+  --bg: #f0ece2;
+  --bg-secondary: #e6e1d6;
+  --text: #2a2a2a;
+  --text-secondary: #5a5248;
+  --accent: #0088aa;
+  --accent-hover: #006688;
+  --border: #d4cfc4;
+  --code-bg: #e6e1d6;
+  --selection-bg: #0088aa33;
 }

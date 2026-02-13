@@ -4,15 +4,15 @@
   {{- partial "head.html" . -}}
 </head>
 <body>
+  <a href="#main" class="skip-link">skip to content</a>
   <div class="site">
     {{- partial "header.html" . -}}
-    <main class="site-main">
+    <main class="site-main" id="main">
       <div class="container">
         {{- block "main" . }}{{ end -}}
       </div>
     </main>
     {{- partial "footer.html" . -}}
   </div>
-  {{ with .Site.Params.cloudflareAnalytics }}<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "{{ . }}"}'></script>{{ end }}
 </body>
 </html>

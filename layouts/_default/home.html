@@ -13,7 +13,7 @@
     {{ range . }}
     <li class="timeline-item{{ if .current }} current{{ end }}">
       <div class="timeline-role">{{ .role }}</div>
-      <div class="timeline-company">{{ .company }}</div>
+      <div class="timeline-company">{{ with .url }}<a href="{{ . }}" target="_blank" rel="nofollow noopener">{{ end }}{{ .company }}{{ with .url }}</a>{{ end }}</div>
       <div class="timeline-date">{{ .date }}</div>
     </li>
     {{ end }}
