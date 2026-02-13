@@ -28,7 +28,9 @@ jobs:
           extended: true
 
       - name: Build
-        run: hugo --minify --source exampleSite --themesDir ../..
+        run: |
+          ln -s "$GITHUB_WORKSPACE" ../terminal
+          hugo --minify --source exampleSite --themesDir ../..
         env:
           HUGO_ENVIRONMENT: production
 
